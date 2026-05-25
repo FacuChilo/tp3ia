@@ -1,0 +1,114 @@
+=== PROTOTIPO HOPFIELD 10x10 ===
+Patrones almacenados: aro objetivo, aro desplazado y cuadrado.
+
+PATRON OBJETIVO (ARO):
+00 | ..........
+01 | ....XX....
+02 | ..XXXXXX..
+03 | ..X....X..
+04 | .XX....XX.
+05 | .XX....XX.
+06 | ..X....X..
+07 | ..XXXXXX..
+08 | .R..XX....
+09 | .R........
+
+ENTRADA RUIDOSA:
+00 | X.X.......
+01 | ..X.XX....
+02 | ...XXXXX..
+03 | ..X....X..
+04 | XXXX..XXX.
+05 | .XX...XXX.
+06 | X.X.XX.X..
+07 | ...XXXXX..
+08 | .R.XXX....
+09 | .R.......X
+
+========================================
+METODO: HEBB
+========================================
+Iteracion 0 (entrada): energia = -31.6200
+00 | X.X.......
+01 | ..X.XX....
+02 | ...XXXXX..
+03 | ..X....X..
+04 | XXXX..XXX.
+05 | .XX...XXX.
+06 | X.X.XX.X..
+07 | ...XXXXX..
+08 | .R.XXX....
+09 | .R.......X
+
+Iteracion 1: energia = -62.7400
+00 | ..........
+01 | ....XX....
+02 | ..XXXXXX..
+03 | ..X....X..
+04 | .XX....XX.
+05 | .XX....XX.
+06 | ..X....X..
+07 | ..XXXXXX..
+08 | .R..XX....
+09 | .R........
+
+Iteracion 2: energia = -62.7400
+00 | ..........
+01 | ....XX....
+02 | ..XXXXXX..
+03 | ..X....X..
+04 | .XX....XX.
+05 | .XX....XX.
+06 | ..X....X..
+07 | ..XXXXXX..
+08 | .R..XX....
+09 | .R........
+
+Convergencia alcanzada en la iteracion 2.
+Centro estimado (sin contar el punto de referencia):
+X = 4.50   Y = 4.50
+
+
+========================================
+METODO: MATRIZ PSEUDOINVERSA
+========================================
+Iteracion 0 (entrada): energia = -24.5122
+00 | X.X.......
+01 | ..X.XX....
+02 | ...XXXXX..
+03 | ..X....X..
+04 | XXXX..XXX.
+05 | .XX...XXX.
+06 | X.X.XX.X..
+07 | ...XXXXX..
+08 | .R.XXX....
+09 | .R.......X
+
+Iteracion 1: energia = -48.5000
+00 | ..........
+01 | ....XX....
+02 | ..XXXXXX..
+03 | ..X....X..
+04 | .XX....XX.
+05 | .XX....XX.
+06 | ..X....X..
+07 | ..XXXXXX..
+08 | .R..XX....
+09 | .R........
+
+Iteracion 2: energia = -48.5000
+00 | ..........
+01 | ....XX....
+02 | ..XXXXXX..
+03 | ..X....X..
+04 | .XX....XX.
+05 | .XX....XX.
+06 | ..X....X..
+07 | ..XXXXXX..
+08 | .R..XX....
+09 | .R........
+
+Convergencia alcanzada en la iteracion 2.
+Centro estimado (sin contar el punto de referencia):
+X = 4.50   Y = 4.50
+
